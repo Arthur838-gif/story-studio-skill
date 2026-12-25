@@ -1,0 +1,22 @@
+schema_version: 1
+project_name: story-studio
+
+routes:
+  file: references/three-lines.md
+  tracks:
+    - shanhai
+    - kandong
+    - xinli
+
+legacy_tracks:
+  - history
+  - biography
+  - folkstory
+  - knowledge
+  - philosophy
+
+voice_lock:
+  file: references/three-line-voices.md
+
+contract:
+  file: references/workflow-contract.md

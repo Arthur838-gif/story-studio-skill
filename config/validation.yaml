@@ -1,0 +1,15 @@
+schema_version: 1
+
+checks:
+  contract:
+    entry: scripts/check_story_contract.py
+    status: implemented
+  handoff:
+    entry: scripts/check_handoff.py
+    status: implemented
+  media_probe:
+    entry: scripts/media_probe.py
+    status: implemented
+  unified:
+    entry: scripts/validate_project.py
+    status: implemented

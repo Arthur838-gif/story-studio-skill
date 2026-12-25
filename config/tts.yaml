@@ -1,0 +1,28 @@
+schema_version: 1
+
+# 统一标注为 TTS；具体服务参数在此集中配置，凭据只从环境变量读取。
+provider: tts
+
+service:
+  endpoint: https://api.mosi.cn/v1/audio/speech
+  model: moss-tts-2.0-flash-preview
+  response_format: mp3
+  delivery_method: url
+  auth_env: MOSS_API_KEY
+
+voice_design:
+  endpoint: https://api.mosi.cn/v1/audio/voice/generations
+  model: moss-voice-design-2.0
+
+voice_lock:
+  file: references/three-line-voices.md
+  rule: single_voice_per_project
+
+synthesis:
+  per_shot: true
+  duration_source: measured_audio_duration
+  pause_marker: "[pause Xs]"
+
+credentials:
+  location: host_secure_config_or_environment
+  never_in_repo: true

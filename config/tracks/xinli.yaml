@@ -1,0 +1,38 @@
+track_id: xinli
+name: 心里有数
+
+triggers:
+  - 心里有数
+  - 哲思
+  - 哲学心理学
+
+writing_source: philosophy-writing
+
+video:
+  aspect_ratio: "4:3"
+  duration_seconds:
+    min: 150
+    max: 180
+  platforms:
+    - 抖音
+    - 小红书
+    - 视频号
+
+watermark: false
+
+story:
+  default_blocks: 7
+  words: "650-750"
+
+content:
+  original_content_required: true
+  require_mental_health_boundary: true
+
+publish:
+  cadence: 每周2更（周三/日）
+  windows: 21:30-22:30 深夜档
+  sticker_edition: 不启用
+
+voice:
+  voice_id: a3158572-0aeb-4e47-ba7f-ae7a5fbbfe0f
+  backup_voice_id: 54ddcce2-609b-4ee9-a0c0-1b543d9120e8

@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "selection_rule": "用户点名风格或style_id时直接套用；题材与某一模板themes明确对应时自动套用并在交付时说明所用模板；对应多个或不明确时列出候选让用户选。模板只约束视觉表现，不改变文稿事实与人物身份。",
+  "templates": [
+    {
+      "id": "chinese-folk-horror",
+      "name": "中式民俗惊悚风",
+      "aliases": [
+        "中式惊悚",
+        "民俗恐怖",
+        "红嫁衣风",
+        "中式恐怖"
+      ],
+      "themes": [
+        "民间故事",
+        "民俗传说",
+        "中式恐怖",
+        "古宅怪谈",
+        "冥婚",
+        "乡村怪谈"
+      ],
+      "status": "validated",
+      "prompt": "竖屏9:16，中式民俗惊悚写实电影感：{scene}，冷青色月光与大红色强对比，雾气弥漫，胶片颗粒，无文字无水印",
+      "file": "styles/chinese-folk-horror.md"
+    },
+    {
+      "id": "urban-suspense",
+      "name": "都市悬疑风",
+      "aliases": [
+        "都市悬疑",
+        "现代悬疑",
+        "犯罪悬疑"
+      ],
+      "themes": [
+        "都市悬疑",
+        "犯罪",
+        "刑侦",
+        "心理惊悚",
+        "现代怪谈"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，都市悬疑电影写实感：{scene}，冷灰蓝基调，雨夜湿地面反光，低饱和，无可读文字无水印",
+      "file": "styles/urban-suspense.md"
+    },
+    {
+      "id": "xianxia-fantasy",
+      "name": "玄幻修仙风",
+      "aliases": [
+        "玄幻",
+        "修仙",
+        "仙侠"
+      ],
+      "themes": [
+        "玄幻",
+        "修仙",
+        "仙侠",
+        "东方奇幻"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，东方玄幻修仙插画：{scene}，云海山门，青白墨蓝配金色灵光，细腻厚涂，无文字无水印",
+      "file": "styles/xianxia-fantasy.md"
+    },
+    {
+      "id": "wuxia-jianghu",
+      "name": "武侠江湖风",
+      "aliases": [
+        "武侠",
+        "江湖"
+      ],
+      "themes": [
+        "武侠",
+        "江湖恩仇",
+        "古代侠客"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，武侠江湖电影写实感：{scene}，墨绿赭石低饱和，雨雾竹林氛围，无文字无水印",
+      "file": "styles/wuxia-jianghu.md"
+    },
+    {
+      "id": "sci-fi-future",
+      "name": "科幻未来风",
+      "aliases": [
+        "科幻",
+        "未来",
+        "赛博"
+      ],
+      "themes": [
+        "科幻",
+        "未来城市",
+        "太空",
+        "人工智能",
+        "赛博朋克"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，硬科幻电影写实感：{scene}，深蓝灰基底，青橙光带对比，金属玻璃材质，无可读文字无水印",
+      "file": "styles/sci-fi-future.md"
+    },
+    {
+      "id": "apocalypse-wasteland",
+      "name": "末世废土风",
+      "aliases": [
+        "末世",
+        "废土"
+      ],
+      "themes": [
+        "末世",
+        "废土",
+        "丧尸",
+        "灾变"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，末世废土写实感：{scene}，土黄灰褐褪色低饱和，尘雾弥漫，粗粝颗粒，无文字无水印",
+      "file": "styles/apocalypse-wasteland.md"
+    },
+    {
+      "id": "healing-rural",
+      "name": "治愈田园风",
+      "aliases": [
+        "治愈",
+        "田园",
+        "乡村治愈"
+      ],
+      "themes": [
+        "治愈",
+        "田园生活",
+        "乡村",
+        "美食",
+        "慢生活"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，治愈田园写实插画：{scene}，暖阳与草木绿，明亮柔和自然光，无文字无水印",
+      "file": "styles/healing-rural.md"
+    },
+    {
+      "id": "children-picturebook",
+      "name": "儿童绘本风",
+      "aliases": [
+        "绘本",
+        "儿童故事",
+        "童话"
+      ],
+      "themes": [
+        "儿童故事",
+        "童话",
+        "寓言",
+        "亲子"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，儿童绘本水彩风：{scene}，圆润造型，柔和手绘纸纹，明亮暖色，无文字无水印",
+      "file": "styles/children-picturebook.md"
+    },
+    {
+      "id": "republican-spy",
+      "name": "民国谍战风",
+      "aliases": [
+        "民国",
+        "谍战",
+        "年代剧"
+      ],
+      "themes": [
+        "民国",
+        "谍战",
+        "年代情感",
+        "旧上海"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，民国谍战电影感：{scene}，墨绿暗金酒红低饱和，雨夜街道反光，无可读文字无水印",
+      "file": "styles/republican-spy.md"
+    },
+    {
+      "id": "modern-romance",
+      "name": "都市情感风",
+      "aliases": [
+        "都市情感",
+        "现代言情",
+        "治愈情感"
+      ],
+      "themes": [
+        "都市情感",
+        "现代言情",
+        "职场",
+        "家庭"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，都市情感剧写实感：{scene}，暖灰奶油色，窗边自然光，背景柔和虚化，无可读文字无水印",
+      "file": "styles/modern-romance.md"
+    },
+    {
+      "id": "historical-realism",
+      "name": "历史写实风",
+      "aliases": [
+        "写实风",
+        "历史写实"
+      ],
+      "themes": [
+        "历史",
+        "人物传记"
+      ],
+      "status": "existing",
+      "file": "styles/historical-realism.md",
+      "prompt": "见风格文件"
+    },
+    {
+      "id": "historical-comic",
+      "name": "厚涂历史漫画风",
+      "aliases": [
+        "漫画风",
+        "厚涂漫画风"
+      ],
+      "themes": [
+        "历史",
+        "人物传记"
+      ],
+      "status": "existing",
+      "file": "styles/historical-comic.md",
+      "prompt": "见风格文件"
+    },
+    {
+      "id": "monochrome-narrative",
+      "name": "黑白叙事风",
+      "aliases": [
+        "黑白叙事",
+        "黑白纪实叙事风"
+      ],
+      "themes": [
+        "近现代人物",
+        "纪实"
+      ],
+      "status": "existing",
+      "file": "styles/monochrome-narrative.md",
+      "prompt": "见风格文件"
+    },
+    {
+      "id": "shangmei-animation",
+      "name": "上美影手绘风",
+      "aliases": [
+        "上美影",
+        "上海美术电影制片厂",
+        "水墨淡彩",
+        "剪纸风",
+        "敦煌重彩"
+      ],
+      "themes": [
+        "民间故事",
+        "神话传说",
+        "儿童故事",
+        "寓言",
+        "国风动画"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，上海美术电影制片厂经典手绘动画风：{scene}，水墨淡彩或剪纸质感，线条简洁有力，专属色盘（黛青、赭石、朱红、藤黄、月白），留白构图，无文字无水印",
+      "file": "styles/shangmei-animation.md"
+    },
+    {
+      "id": "ink-wash",
+      "name": "水墨写意风",
+      "aliases": [
+        "水墨",
+        "国画",
+        "写意"
+      ],
+      "themes": [
+        "武侠",
+        "历史",
+        "诗词故事",
+        "山水传说",
+        "文人故事"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，中国水墨写意画：{scene}，宣纸质感，墨分五色，飞白与晕染，极简留白，一点朱红点缀，无文字无水印",
+      "file": "styles/ink-wash.md"
+    },
+    {
+      "id": "retro-film",
+      "name": "复古胶片风",
+      "aliases": [
+        "复古",
+        "胶片",
+        "年代感",
+        "八九十年代"
+      ],
+      "themes": [
+        "年代故事",
+        "怀旧",
+        "小镇往事",
+        "知青",
+        "老照片故事"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，复古胶片摄影感：{scene}，暖黄褪色，胶片颗粒与轻微漏光，老照片色偏，年代服饰道具准确，无文字无水印",
+      "file": "styles/retro-film.md"
+    },
+    {
+      "id": "dark-comic",
+      "name": "暗黑漫画风",
+      "aliases": [
+        "暗黑漫画",
+        "哥特漫画",
+        "黑白漫画"
+      ],
+      "themes": [
+        "都市怪谈",
+        "心理惊悚",
+        "暗黑童话",
+        "犯罪故事"
+      ],
+      "status": "draft",
+      "prompt": "竖屏9:16，暗黑漫画厚涂：{scene}，高对比明暗，粗粝笔触，黑灰基底一点猩红，压迫感构图，无文字无水印无对话框",
+      "file": "styles/dark-comic.md"
+    }
+  ]
+}

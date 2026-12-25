@@ -1,0 +1,47 @@
+track_id: shanhai
+name: 山海有灵
+
+triggers:
+  - 山海有灵
+  - 山海经
+  - 异兽
+  - 聊斋
+  - 志怪
+  - 民间故事
+  - 人间有灵
+
+writing_source: folkstory-writing
+
+video:
+  aspect_ratio: "9:16"
+  duration_seconds: 60
+  platforms:
+    - 视频号
+    - 小绿书
+    - 抖音
+    - 小红书
+
+watermark: false
+
+image:
+  aspect_ratio: "3:4"
+  resolution: "1080x1440"
+  default_count: 7
+
+style:
+  name: 水墨重彩国风
+  note: 风格模板待补；近期候选 ink-wash / shangmei-animation 均为 draft
+
+content:
+  require_source: true
+  require_legend_basis: true
+  public_domain_original: true
+
+publish:
+  cadence: 每周3更（周一/三/五）
+  windows: 视频号+小绿书 07:30 或 19:30；抖音/小红书 20:00
+  mix: 异兽60%/民间20%/神话志怪20%混排
+
+voice:
+  voice_id: fff33f31-60a3-4967-9470-ccb742eae244
+  backup_voice_id: 840f7914-f840-491f-8443-f9eb4f133274

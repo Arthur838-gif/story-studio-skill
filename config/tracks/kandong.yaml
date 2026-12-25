@@ -1,0 +1,53 @@
+track_id: kandong
+name: 看懂一点
+
+triggers:
+  - 看懂一点
+  - 知识科普
+  - 博弈论
+  - Vibe知识
+  - 概念可视化
+
+writing_source: knowledge-writing
+
+video:
+  aspect_ratio: "9:16"
+  duration_seconds:
+    min: 120
+    max: 150
+  platforms:
+    - 抖音
+    - 小红书
+    - 视频号
+
+watermark: false
+
+animation:
+  primary_mode: code_animation
+
+structure:
+  hook: "0-4"
+  intuitive_answer: "4-20"
+  graph_deduction: "20-70"
+  counter_intuitive_reveal: "70-100"
+  life_extension: "100-130"
+  slogan_next_hook: "130-140"
+
+content:
+  source_first: true
+  require_claims_ledger: true
+  ai_generated_numeric_images: false
+
+slogan: 看懂一点，判断就稳一点
+
+topics:
+  mix: 物理/数学/心理/经济/博弈混排
+  game_theory_share: 约四分之一
+
+publish:
+  cadence: 每周2-3更（周二/四，周六机动）
+  windows: 抖音/小红书 12:15 或 20:30，视频号同步 20:30
+
+voice:
+  voice_id: bec2109a-5e50-4fbf-a2a3-e8f1624899be
+  backup_voice_id: 2fb855ce-41c4-4a58-abaa-99bd4d914f1d
